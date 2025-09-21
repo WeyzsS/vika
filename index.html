@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Для Вики 💖</title>
+  <style>
+    body {
+      font-family: "Arial", sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #e6f7ff);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    h1 {
+      font-size: 28px;
+      color: #ff4da6;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #ff80bf;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      border-radius: 12px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff4da6;
+    }
+    p {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Привет, Вика 🐱💖</h1>
+  <button onclick="showMessage()">Тыкни меня ✨</button>
+  <p id="message"></p>
+
+  <script>
+    const messages = [
+      "Ты чудо 💕",
+      "Ты самая милая 🐯",
+      "С тобой тепло 😌",
+      "Ты вдохновение 🌸",
+      "Люблю твою улыбку 😊"
+    ];
+
+    function showMessage() {
+      const randomIndex = Math.floor(Math.random() * messages.length);
+      document.getElementById("message").innerText = messages[randomIndex];
+    }
+  </script>
+</body>
+</html>
